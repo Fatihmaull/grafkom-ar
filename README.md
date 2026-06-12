@@ -2,6 +2,8 @@
 
 Marker-based educational AR app built with **Unity 2022.3 LTS**, **Vuforia Engine**, and **C#**. Users scan physical waste-category cards (Organik, Anorganik, B3) to view 3D models and an interactive World Space UI with Info, Recycling, and Mini-Quiz tabs.
 
+**Journal paper draft:** see [`EcoWaste-Paper/`](EcoWaste-Paper/) for the IMRaD article (separate from Unity source).
+
 ## Quick Start
 
 1. Open this folder in **Unity 2022.3 LTS** (or newer 2022.3 patch).
