@@ -4,6 +4,8 @@ Draft artikel jurnal untuk proyek **AR Eco-Waste Sorting Guide** (Kartu Pintar P
 
 Folder ini **terpisah** dari implementasi Unity di [`../EcoWasteAR/`](../EcoWasteAR/).
 
+**Di GitHub:** draft paper ada di [grafkom-ar/EcoWaste-Paper](https://github.com/Fatihmaull/grafkom-ar/tree/main/EcoWaste-Paper) (subfolder repo yang sama dengan kode Unity).
+
 ## Struktur
 
 | Folder | Isi |
