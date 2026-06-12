@@ -1,0 +1,26 @@
+{
+    "name": "EcoWaste.Editor",
+    "rootNamespace": "EcoWaste.Editor",
+    "references": [
+        "EcoWaste.Core",
+        "EcoWaste.Data",
+        "EcoWaste.AR",
+        "EcoWaste.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

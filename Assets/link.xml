@@ -1,0 +1,9 @@
+<linker>
+  <assembly fullname="Vuforia.Unity.Engine" preserve="all"/>
+  <assembly fullname="Vuforia.Unity.Wrapper" preserve="all"/>
+  <assembly fullname="EcoWaste.Core" preserve="all"/>
+  <assembly fullname="EcoWaste.Data" preserve="all"/>
+  <assembly fullname="EcoWaste.AR" preserve="all"/>
+  <assembly fullname="EcoWaste.UI" preserve="all"/>
+  <assembly fullname="EcoWaste.VuforiaIntegration" preserve="all"/>
+</linker>
